@@ -1,0 +1,22 @@
+[
+{"question":"What is supervised learning?","expected":"ml-2"},
+{"question":"What is unsupervised learning?","expected":"ml-3"},
+{"question":"Explain overfitting","expected":"ml-5"},
+{"question":"What is precision?","expected":"ml-6"},
+{"question":"What is recall?","expected":"ml-6"},
+{"question":"What does F1 score combine?","expected":"ml-6"},
+{"question":"How do training validation and test sets differ?","expected":"ml-4"},
+{"question":"What does classification predict?","expected":"ml-2"},
+{"question":"What is clustering?","expected":"ml-3"},
+{"question":"What does dimensionality reduction do?","expected":"ml-3"},
+{"question":"What is retrieval augmented generation?","expected":"ml-7"},
+{"question":"Does RAG retrain a language model?","expected":"ml-7"},
+{"question":"How can regularization reduce overfitting?","expected":"ml-5"},
+{"question":"What is machine learning?","expected":"ml-1"},
+{"question":"How does a spam classifier learn?","expected":"ml-2"},
+{"question":"How is accuracy defined?","expected":"ml-6"},
+{"question":"What set helps tune hyperparameters?","expected":"ml-4"},
+{"question":"What is quantum chromodynamics?","expected":null},
+{"question":"What is photosynthesis?","expected":null},
+{"question":"Explain plate tectonics.","expected":null}
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An avatar-first, document-grounded AI learning workspace.">
+  <title>S.A.L. — Sit and Learn</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#tutor"><span class="brand-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M7 16 16 5l9 11-9 11L7 16Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg></span><span>S.A.L<span class="brand-dot">.</span><small>SIT AND LEARN</small></span></a>
+      <div class="nav-label">Workspace</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#tutor" class="nav-link" data-page="tutor"><span data-icon="chat"></span> AI Tutor</a>
+        <a href="#materials" class="nav-link" data-page="materials"><span data-icon="folder"></span> Study materials <span class="nav-count" id="doc-count">1</span></a>
+        <a href="#quiz" class="nav-link" data-page="quiz"><span data-icon="quiz"></span> Practice quiz</a>
+        <a href="#progress" class="nav-link" data-page="progress"><span data-icon="chart"></span> My progress</a>
+      </nav>
+      <div class="nav-label course-label">Current course</div>
+      <button class="course-card" id="course-button">
+        <span class="course-icon" data-icon="book"></span><span><b id="course-name">ML Fundamentals</b><small id="course-caption">1 study material</small></span><span data-icon="chevron"></span>
+      </button>
+      <div class="side-bottom">
+        <div class="side-tip"><span class="spark" data-icon="sparkles"></span><b>Learn at your pace.</b><p>Ask questions, explore your notes, and test what you know.</p></div>
+        <button class="nav-link settings-link" id="settings"><span data-icon="settings"></span> Settings</button>
+        <div class="profile"><span class="profile-avatar">S</span><span><b>Study workspace</b><small>Personal learning space</small></span></div>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div class="bread"><button class="mobile-menu icon-btn" id="mobile-menu" aria-label="Toggle navigation" data-icon="menu"></button><span>Workspace</span><span class="slash">/</span><strong id="breadcrumb">AI Tutor</strong></div>
+        <div class="top-actions"><button class="mode-badge" id="mode-badge"><span class="status-dot"></span><span id="mode-label">Demo mode</span></button><button class="icon-btn" id="top-settings" aria-label="Settings" data-icon="settings"></button></div>
+      </header>
+      <div class="workspace">
+        <div class="page-title"><div><div class="eyebrow"><span data-icon="sparkles"></span> YOUR PERSONAL AI TUTOR</div><h1 id="page-title">Let's learn something new.</h1><p id="page-subtitle">A little curiosity goes a long way. Ask S.A.L. anything about your study material.</p></div><button id="title-action" class="button secondary"><span data-icon="plus"></span> <span>New chat</span></button></div>
+        <div id="view"></div>
+      </div>
+      <footer class="footer"><span>S.A.L. — Sit and Learn <span class="middot">·</span> Portfolio prototype</span><button id="about-button" class="text-btn">About this project</button></footer>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
