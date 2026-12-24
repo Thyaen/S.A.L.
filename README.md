@@ -1,6 +1,6 @@
-# S.A.L. — Sit and Learn
+# S.A.L.
 
-S.A.L. (Sit and Learn) is a document-grounded learning avatar prototype for exploring **learning technologies, fullstack development, UI/UX, and LLM-backed knowledge retrieval**. The project is designed to be understandable, testable, and extensible rather than a black-box chatbot.
+S.A.L. is a document-grounded learning avatar prototype for exploring **learning technologies, fullstack development, UI/UX, and LLM-backed knowledge retrieval**. The project is designed to be understandable, testable, and extensible rather than a black-box chatbot.
 
 ## What you can demo
 
